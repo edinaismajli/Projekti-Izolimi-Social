@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const date = new Date();
     date.setTime(date.getTime() + days * 24 * 60 * 60 * 1000);
     const expires = "expires=" + date.toUTCString();
-    // Path=/ siguron që cookie të jetë në të gjitha faqet
+   
     document.cookie =
       name + "=" + value + ";" + expires + ";path=/;SameSite=Lax";
   }
@@ -35,13 +35,11 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // ----------------------------------------------------
-  // 2. Funksionaliteti i Kontrastit të Lartë (Zgjidhja e Problemeve me Shikim)
-  // ----------------------------------------------------
+ 
   const contrastToggle = document.getElementById("contrast-toggle");
   const contrastKey = "high_contrast_mode";
 
-  // Ngarkon gjendjen e kontrastit nga seanca e fundit
+ 
   if (localStorage.getItem(contrastKey) === "true") {
     body.classList.add("high-contrast");
   }
@@ -56,9 +54,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // ----------------------------------------------------
-  // 3. Kontrolli i Madhësisë së Shkronjave (Zmadhuesi)
-  // ----------------------------------------------------
+  
   const fontIncrease = document.getElementById("font-increase");
   const fontDecrease = document.getElementById("font-decrease");
   const fontKey = "font_size_setting";
