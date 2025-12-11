@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kontakti - Mbështetje e Aksesueshme - Porti i Shpresës</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="main-body">
+
+<header class="navbar">
+    <div class="inner-container">
+        <a href="index.html" class="logo-box">
+            <img class="logo" src="img/F.Logo.png" alt="Porti i Shpreses">
+            <span class="logo-text">PORTI I SHPRESËS</span>
+        </a>
+        <nav class="nav">
+            <a href="index.html">Ballina</a>
+            <a href="Rrethnesh.html">Rreth Nesh</a>
+            <div class="dropdown">
+                <a class="dropdown-toggle">Tema</a> 
+                <div class="dropdown-menu">
+                    <a href="Izolimi.html">Çka është izolimi?</a>
+                    <a href="Pasojat.html">Pasojat</a>
+                    <a href="Zgjidhjet.html">Zgjidhjet</a> 
+                </div>
+            </div>
+            <div class="dropdown">
+                <a class="dropdown-toggle">Mbështetja</a>
+                <div class="dropdown-menu">
+                    <a href="Komuniteti.html">Komuniteti & Forumi</a>
+                    <a href="Aktivitetet.html">Aktivitetet</a>
+                </div>
+            </div>
+            <a href="Kontakti.html" class="btn1 active-contact" style="text-decoration:none;">Kontakti</a>
+        </nav>
+    </div>
+</header>
+
+<div id="accessibility-menu">
+    <button id="contrast-toggle" aria-label="Ndrysho Kontrastin" title="Kontrasti"><i class="fas fa-eye"></i></button>
+    <button id="font-increase" aria-label="Rrit Madhësinë e Shkronjave" title="Rrit Shkronjat">A+</button>
+    <button id="font-decrease" aria-label="Zvogël Madhësinë e Shkronjave" title="Zvogël Shkronjat">A-</button>
+</div>
+
+<main class="content-page container">
+    <h1 style="text-align:center;">Kontaktoni Stafin Tonë Mbështetës</h1>
+
+    <div class="hero-text">
+        <p>Ne ofrojmë mbështetje me theks te aksesueshmëria. Nëse keni nevojë për të folur me dikë, të bëni pyetje rreth shërbimeve tona **specifike për aftësitë e kufizuara** ose të ofroni vullnetarisht ndihmën tuaj, ne jemi këtu. Të gjitha komunikimet trajtohen me konfidencialitet të plotë.</p>
+    </div>
+
+    <section>
+        <h3><i class="fas fa-envelope" style="color:var(--gold);"></i> Forma e Kontaktit</h3>
+        <p>Përdorni formularin e mëposhtëm për t'i dërguar një mesazh ekipit tonë:</p>
+        <form action="#" method="POST" style="max-width: 600px;">
+            <div style="margin-bottom: 15px;">
+                <label for="name" style="display: block; margin-bottom: 5px;">Emri Juaj (Opsionale):</label>
+                <input type="text" id="name" name="name" style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid var(--border); background-color: #12171d; color: var(--text);">
+            </div>
+            <div style="margin-bottom: 15px;">
+                <label for="email" style="display: block; margin-bottom: 5px;">Emaili Juaj:</label>
+                <input type="email" id="email" name="email" required style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid var(--border); background-color: #12171d; color: var(--text);">
+            </div>
+            <div style="margin-bottom: 20px;">
+                <label for="topic" style="display: block; margin-bottom: 5px;">Tema e Mesazhit (p.sh., Mbështetje Aksesueshmërie):</label>
+                <select id="topic" name="topic" required style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid var(--border); background-color: #12171d; color: var(--text);">
+                    <option value="" disabled selected>Zgjidhni një temë</option>
+                    <option value="mbeshtetje">Kërkesë mbështetjeje / Psikolog</option>
+                    <option value="aksesueshmeri">Pyetje rreth aksesueshmërisë së platformës</option>
+                    <option value="vullnetarizem">Vullnetarizëm dhe Donacione</option>
+                    <option value="tjeter">Tjetër</option>
+                </select>
+            </div>
+            <div style="margin-bottom: 20px;">
+                <label for="message" style="display: block; margin-bottom: 5px;">Mesazhi Juaj:</label>
+                <textarea id="message" name="message" rows="5" required style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid var(--border); background-color: #12171d; color: var(--text);"></textarea>
+            </div>
+            <button type="submit" class="btn1">Dërgo Mesazhin</button>
+        </form>
+    </section>
+
+    <section style="background: #12171d; margin-top: 40px;">
+        <h3><i class="fas fa-headset" style="color:var(--gold);"></i> Linja e ndihmës & qasja (Adaptuar)</h3>
+        <p>Ju lutemi vini re se shërbimet tona telefonike dhe fizike janë të përshtatura:</p>
+        <ul>
+            <li>Email: portashpreses@gmail.com(Përgjigje brenda 4 orëve)</li>
+            <li>Linja e Ndihmës (24/7): +383 (45) 123 456 
+                <span style="display:block; font-size: 0.9em; color: #ccc;">* Disponojmë operatorë të trajnuar për komunikim me persona me aftësi të kufizuara.</span>
+            </li>
+            <li>Adresa (Vullnetare): Rr. Vullnetarëve, Nr. 12, Prishtinë, Kosovë 
+                <span style="display:block; font-size: 0.9em; color: #ccc;">* Ky vendim ka rampë hyrëse dhe tualet të adaptuar.</span>
+            </li>
+        </ul>
+        <p style="margin-top: 15px;">Ne jemi të përkushtuar ndaj lehtësimit të kontaktit tuaj.</p>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="cols">
+            <div>
+                <a href="index.html">Izolimi Social</a>
+                <p style="margin:12px 0 0; max-width:380px">
+                    Së bashku e kthejmë izolimin në bashkësi. 🤝
+                </p>
+            </div>
+            <div>
+                <h4>Informata</h4>
+                <div><a href="Rrethnesh.html">Rreth Nesh</a></div>
+                <div><a href="Kontakti.html">Kontakt</a></div>
+                <div><a href="#">Qëllimet</a></div>
+            </div>
+            <div>
+                <h4>Burime</h4>
+                <div><a href="Izolimi.html">Artikuj</a></div>
+                <div><a href="#">Statistika</a></div>
+                <div><a href="Aktivitetet.html">Hulumtime</a></div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div id="cookie-notice" class="cookie-notice" role="dialog" aria-live="polite">
+    <p>Kjo faqe përdor cookies për funksionalitetin dhe përmirësimin e përvojës tuaj. Duke vazhduar, ju pranoni përdorimin e tyre.</p>
+    <button id="accept-cookies" class="btn1">Prano Cookies</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
