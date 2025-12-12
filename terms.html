@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termat dhe Kushtet | Izolimi Social</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    padding: 2rem;
+    background-color: #161B2F;
+    color: #f8f5f5;
+  }
+
+  .terms-container {
+    max-width: 800px;
+    margin: auto;
+    background: #002147;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  h1 {
+    text-align: center;
+    color: #ee9be6;
+  }
+
+  section {
+    margin-top: 1.5rem;
+  }
+
+  h2 {
+    color: #ee9be6;
+  }
+
+  p {
+    line-height: 1.6;
+  }
+
+  .btn-container {
+    text-align: center;
+    margin-top: 2rem;
+  }
+
+  button {
+    padding: 0.8rem 2rem;
+    margin: 0 0.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  #accept-btn {
+    background-color: #ee9be6;
+    color: darkblue;
+  }
+
+  #decline-btn {
+    background-color: #afa6a6;
+    color: #333;
+  }
+</style>
+</head>
+<body>
+
+<div class="terms-container">
+  <h1>Termat dhe Kushtet</h1>
+  <p>Ju lutemi lexoni me kujdes këto terma përpara se të përdorni faqen tonë.</p>
+
+  <section>
+    <h2>1. Përdorimi i faqes</h2>
+    <p>Përdorimi i faqes nënkupton dakordësinë me këto kushte. Nuk duhet të përdorni faqen për qëllime të paligjshme ose të cenoni të drejtat e të tjerëve.</p>
+  </section>
+
+  <section>
+    <h2>2. Përmbajtja</h2>
+    <p>Të gjitha materialet janë për qëllim informues. Rezervojmë të drejtën të ndryshojmë përmbajtjen pa paralajmërim. Materialet nuk duhet të riprodhohen pa leje.</p>
+  </section>
+
+  <section>
+    <h2>3. Përgjegjësitë</h2>
+    <p>Faqja nuk mban përgjegjësi për dëme direkte ose indirekte nga përdorimi i informacionit. Përdoruesi pranon që përdor faqen me përgjegjësi të tij/saj.</p>
+  </section>
+
+  <section>
+    <h2>4. Privatësia</h2>
+    <p>Politika e privatësisë përshkruan se si i trajtojmë të dhënat tuaja. Për detaje shikoni <a href="privacy.html">Politikën e Privatësisë</a>.</p>
+  </section>
+
+  <section>
+    <h2>5. Cookies</h2>
+    <p>Faqja përdor cookies për të përmirësuar përvojën tuaj. Duke përdorur faqen, ju pranoni përdorimin e tyre.</p>
+  </section>
+
+  <section>
+    <h2>6. Lidhjet e jashtme</h2>
+    <p>Faqja mund të përmbajë lidhje të jashtme. Nuk jemi përgjegjës për përmbajtjen ose sigurinë e faqeve të tjera.</p>
+  </section>
+
+  <section>
+    <h2>7. Ndryshimet e kushteve</h2>
+    <p>Ne rezervojmë të drejtën të ndryshojmë termat dhe kushtet në çdo kohë. Përdoruesit duhet të kontrollojnë rregullisht këtë faqe.</p>
+  </section>
+
+  <section>
+    <h2>8. Mos-disponimi për të miturit</h2>
+    <p>Faqja nuk është e synuar për fëmijë nën 10 vjeç. Përdoruesit nën moshën e lejuar duhet të përdorin faqen vetëm me leje të prindërve ose kujdestarit.</p>
+  </section>
+
+  <section>
+    <h2>9. Kontakti</h2>
+    <p>Për pyetje rreth termave/kushtesh shkruani: <a href="mailto:portashpreses@gmail.com">portashpreses@gmail.com</a></p>
+  </section>
+
+  <div class="btn-container">
+    <button id="accept-btn">Pranoj</button>
+    <button id="decline-btn">Nuk Pranoj</button>
+  </div>
+</div>
+
+<script>
+  const acceptBtn = document.getElementById('accept-btn');
+  const declineBtn = document.getElementById('decline-btn');
+
+  acceptBtn.addEventListener('click', function() {
+    alert("Faleminderit që pranove termat! Po të dërgojmë te faqja kryesore.");
+    window.location.href = "index.html";
+  });
+
+  declineBtn.addEventListener('click', function() {
+    alert("Nuk ke pranuar termat. Nuk mund të vazhdosh.");
+    window.location.href = "about:blank";
+  });
+</script>
+
+</body>
+</html>
+
+
