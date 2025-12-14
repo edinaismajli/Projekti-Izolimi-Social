@@ -93,3 +93,36 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 });
+  const startDiscussionBtn = document.getElementById("start-discussion-btn");
+
+
+
+
+
+  if (startDiscussionBtn) {
+
+    startDiscussionBtn.addEventListener("click", function () {
+
+    
+
+      const heroText = document.querySelector(".hero-text");
+
+      if (heroText) {
+
+          heroText.innerHTML = '<p style="color:var(--gold); font-weight:bold;">Faleminderit! Formulari i diskutimit u shfaq/hap. Formulari i vërtetë do të vendoset këtu.</p>';
+
+      }
+
+      
+
+      
+
+      startDiscussionBtn.disabled = true;
+
+      startDiscussionBtn.textContent = 'Diskutimi është hapur më poshtë...';
+
+
+
+    });
+
+  }
